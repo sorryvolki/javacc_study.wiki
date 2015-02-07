@@ -5,10 +5,10 @@
     - class, method에 대한 정의
 
     1) ref에 대한 type checking 지시자.
-    ref <ref name> : <if def>     // <ref name>은 <if def>로 type checking 해라 
-    ref <ref name> = <expression> // <ref name>은 <expression>의 reduce 결과를
-                                  // reference.
-    ref <ref name> : <if def> = <expression> 
+    ref <ref name> : <list if def>     // <ref name>은 <list if def>로 type checking 해라 
+    ref <ref name> = <expression>      // <ref name>은 <expression>의 reduce 결과를
+                                       // reference.
+    ref <ref name> : <list if def> = <expression> 
 
     * Interface Expression 예제
 
@@ -61,8 +61,15 @@
     3) class, method에 대한 정의
   
     class <ID> : ( <parameer list> ) -> <interface expression> { class body } 
+  
     class a : ( ref a:int, ref b:int) -> int { a }
     class a : ( ref a:int, ref b:int) -> ( ()->{} ) { a }
+  
+    method <ID> : <method interface expression>  { method body } 
+    
+    * method interface와 list interface expression은 다르다.
+    - method interface는 list를 어떤 방식으로 호출하는 가를 규제하고.
+    - list interface는 list가 어떻게 정의되어 있는가를 규제한다.
     
  
     def a : (int a)->int { reduce a } 
