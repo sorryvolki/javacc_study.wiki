@@ -6,7 +6,8 @@
 
     1) ref에 대한 type checking 지시자.
     ref <ref name> : <if def>     // <ref name>은 <if def>로 type checking 해라 
-    ref <ref name> = <expression> // <ref name>은 <expression>의 reduce 결과를 reference.
+    ref <ref name> = <expression> // <ref name>은 <expression>의 reduce 결과를
+                                  // reference.
     ref <ref name> : <if def> = <expression> 
 
     * Interface Expression 예제
@@ -16,7 +17,8 @@
     
     - Function Type
     ref a : (int, int)->int  // 2개의 int를 인자로 받아서 int를 반환하는 함수
-    ref a : (int, int)->( (int, int)->int ) // 2개의 int를 인자로 받아서 함수를 반환하는 함수
+    ref a : (int, int)->( (int, int)->int ) // 2개의 int를 인자로 받아서 함수를
+                                            // 반환하는 함수
     ref a : ( ((int, int)->int), int)->( (int, int)->int ) 
              // 함수를 인자로 받아서 함수를 뱉어 내는 함수
     
@@ -35,7 +37,8 @@
     	name1: int
     	name2: ((int, int)->int) {}
     }
-       // 2개의 인자(함수, 인자)를 받아서 2개의 named element(int, 함수)를 갖는 list를 반환하는 함수      
+       // 2개의 인자(함수, 인자)를 받아서 2개의 named element(int, 함수)를 갖는 list를
+       // 반환하는 함수      
     
     2) interfae의 interface expression 간의 mapping 
 
@@ -62,7 +65,7 @@
     class a : ( ref a:int, ref b:int) -> ( ()->{} ) { a }
     
 
-
+     
  
 
 
