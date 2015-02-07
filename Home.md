@@ -64,8 +64,10 @@
     class a : ( ref a:int, ref b:int) -> int { a }
     class a : ( ref a:int, ref b:int) -> ( ()->{} ) { a }
     
-
-     
+ 
+    def a : (int a)->int { reduce a } 
+    * reduce는 현재 list가 reduce될 ref를 정의한다. 
+    * return은 method가 반환할 ref를 정의한다. 
  
 
 
