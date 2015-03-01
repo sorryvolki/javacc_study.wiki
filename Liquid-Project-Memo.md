@@ -22,9 +22,13 @@ Intelligent base stations
 -->Nokia Liquid Net Category
 
 
-
-###  SK Telecom 시연 기사 (2013.11월)
+### 시연 및 Trial 관련
+* SK Telecom 시연 기사 (2013.11월) <br/>
 http://de.networks.nokia.com/pt-br/news-events/press-room/press-releases/sk-telecom-nsn-successfully-complete-evolved-packet-core-virtualization-proof-of-concept
 
+* Singapore 'StarHub Trialed Nokia's Liquid Applications at WTA Finals '<br/>
+http://broabandtrafficmanagement.blogspot.kr/2014/10/starhub-trialed-nokias-liquid.html<br/>
+Tennis 경기장에서 경기 내요을 확대해서 보거나 Replay를 확인해 볼 수 있는 서비스<br/>
+http://networks.nokia.com/news-events/press-room/press-releases/starhub-and-nokia-networks-at-the-edge-of-mobile-content-delivery<br/>
 
 
