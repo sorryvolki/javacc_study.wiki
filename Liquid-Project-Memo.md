@@ -32,3 +32,5 @@ Tennis 경기장에서 경기 내요을 확대해서 보거나 Replay를 확인�
 http://networks.nokia.com/news-events/press-room/press-releases/starhub-and-nokia-networks-at-the-edge-of-mobile-content-delivery<br/>
 
 
+### MEC 관련
+http://company.nokia.com/en/news/press-releases/2014/10/17/new-mobile-edge-computing-initiative-for-liquid-applications
